@@ -1,5 +1,20 @@
 # Release notes
 
+## [9.6.0](https://github.com/MarketSquare/robotframework-robocop/compare/v9.5.1...v9.6.0) (2026-12-27)
+
+
+### Features
+
+* add overridden-iterator rule ([#2011](https://github.com/MarketSquare/robotframework-robocop/issues/2011)) ([7c58d80](https://github.com/MarketSquare/robotframework-robocop/commit/7c58d80807f4401d47e183b3cd72726d29202841))
+
+
+### Bug Fixes
+
+* don't repeat the condition of inline IFs in AlignTemplatedTestCases ([#2015](https://github.com/MarketSquare/robotframework-robocop/issues/2015)) ([8221b41](https://github.com/MarketSquare/robotframework-robocop/commit/8221b419387dfddb97516c47b07afd364183e256))
+* keep the text of tags with multiple variables in NormalizeTags ([#2013](https://github.com/MarketSquare/robotframework-robocop/issues/2013)) ([4d18636](https://github.com/MarketSquare/robotframework-robocop/commit/4d1863662b629fd870789d014e9272b73c67087d))
+* keep the type of lists and dictionaries in ReplaceWithVAR ([#2016](https://github.com/MarketSquare/robotframework-robocop/issues/2016)) ([4c5b7db](https://github.com/MarketSquare/robotframework-robocop/commit/4c5b7db07aeb474bc9e61fd7510348cbc0efa436))
+* resolve escaped names of Set Local Variable in RenameVariables ([#2018](https://github.com/MarketSquare/robotframework-robocop/issues/2018)) ([cd1d3f4](https://github.com/MarketSquare/robotframework-robocop/commit/cd1d3f4c6831a63de71bbac1aab8f3f8e6cc5418))
+
 ## [9.5.1](https://github.com/MarketSquare/robotframework-robocop/compare/v9.5.0...v9.5.1) (2026-12-09)
 
 
